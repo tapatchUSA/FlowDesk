@@ -14,6 +14,8 @@
 
 FlowDesk is a unified task launcher and scheduler. Pin apps, scripts, folders, and URLs, organise them into categories, and schedule anything to run at a time or interval — with optional UAC elevation. Import and export your setup as JSON. Everything in one tight interface, nothing in the system tray you didn't ask for.
 
+[![Watch on YouTube](https://img.youtube.com/vi/xMM4sVbuVYQ/hqdefault.jpg)](https://www.youtube.com/watch?v=xMM4sVbuVYQ)
+
 ## Features
 
 Built to handle everything you throw at it. Here are the highlights.
