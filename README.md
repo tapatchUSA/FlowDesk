@@ -2,7 +2,7 @@
 <h1 align="center">FlowDesk</h1>
 <p align="center"><b>Launch and organize everything, perfectly.</b></p>
 <p align="center">App Launcher · Windows 10/11 · x64 · ~5 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/FlowDesk/releases/latest"><b>⬇ Download FlowDesk 1.0.7</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/flowdesk/">tapatch.com/tools/flowdesk</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/FlowDesk/releases/latest"><b>⬇ Download FlowDesk 1.0.8</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/flowdesk/">tapatch.com/tools/flowdesk</a></p>
 
 <p align="center">
 <img src="screenshots/flowdesk.png" alt="FlowDesk">
@@ -42,16 +42,18 @@ Search installed apps directly from FlowDesk without opening the Start menu or t
 
 - Scheduled tasks only run while FlowDesk is open. For persistent background scheduling, add FlowDesk itself to Windows startup.
 
-## What's new in 1.0.7
+## What's new in 1.0.8
 
-- Now opens in virtual machines, Remote Desktop and on PCs without a graphics driver: it switches to Direct3D 12 when OpenGL doesn't work
-- If the window still can't open, a message says why instead of the app closing without a word
+- Same font and text sizes as the other TAPATCH apps, so most text is a little bigger
+- New UI size in Settings → Size and window: text, buttons and panels get bigger or smaller together (60–200%). Ctrl + and Ctrl − work too, Ctrl 0 goes back to 100%
+- The window opens where you left it, on the same screen and at the same size. Or pick Full screen under When the window opens
+- The old UI size and Startup window settings are now the Size and window section; your old UI size carries over
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/FlowDesk/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **FlowDesk-Setup-1.0.7.exe** from the [latest release](https://github.com/tapatchUSA/FlowDesk/releases/latest) or from [tapatch.com](https://tapatch.com/tools/flowdesk/).
+1. Download **FlowDesk-Setup-1.0.8.exe** from the [latest release](https://github.com/tapatchUSA/FlowDesk/releases/latest) or from [tapatch.com](https://tapatch.com/tools/flowdesk/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -68,6 +70,7 @@ scoop install tapatch/flowdesk
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.0.8](https://github.com/tapatchUSA/FlowDesk/releases/tag/v1.0.8) | 2026-11-27 | [FlowDesk-Setup-1.0.8.exe](https://github.com/tapatchUSA/FlowDesk/releases/download/v1.0.8/FlowDesk-Setup-1.0.8.exe) | [0 / 68](https://www.virustotal.com/gui/file/d9d32432ec7b610830ab167d4671e5aa212eb8996e16ea871597abe04309d1e6/detection) | `d9d32432ec7b6108…` |
 | [1.0.7](https://github.com/tapatchUSA/FlowDesk/releases/tag/v1.0.7) | 2026-11-11 | [FlowDesk-Setup-1.0.7.exe](https://github.com/tapatchUSA/FlowDesk/releases/download/v1.0.7/FlowDesk-Setup-1.0.7.exe) | [0 / 70](https://www.virustotal.com/gui/file/5cc2118ce29e87f0b5d5de0682b6c25e247eaee26dc241ecd890e6a350f31163/detection) | `5cc2118ce29e87f0…` |
 | [1.0.6](https://github.com/tapatchUSA/FlowDesk/releases/tag/v1.0.6) | 2026-11-07 | [FlowDesk-Setup-1.0.6.exe](https://github.com/tapatchUSA/FlowDesk/releases/download/v1.0.6/FlowDesk-Setup-1.0.6.exe) | [1 / 71](https://www.virustotal.com/gui/file/d404ca51ceb735d652f3ee57417e1f1f0bc21ce133b3c24c6509a86054c88b3c/detection) | `d404ca51ceb735d6…` |
 | [1.0.5](https://github.com/tapatchUSA/FlowDesk/releases/tag/v1.0.5) | 2026-11-05 | [FlowDesk-Setup-1.0.5.exe](https://github.com/tapatchUSA/FlowDesk/releases/download/v1.0.5/FlowDesk-Setup-1.0.5.exe) | [1 / 71](https://www.virustotal.com/gui/file/5fffbdf8162e513bbad89ed293fcf420989e8f6f4144dc635014e641dce5740f/detection) | `5fffbdf8162e513b…` |
@@ -79,11 +82,11 @@ scoop install tapatch/flowdesk
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. FlowDesk 1.0.7: **0 / 70** engines flag it · [view report](https://www.virustotal.com/gui/file/5cc2118ce29e87f0b5d5de0682b6c25e247eaee26dc241ecd890e6a350f31163/detection)
+Every installer is scanned on VirusTotal before release. FlowDesk 1.0.8: **0 / 68** engines flag it · [view report](https://www.virustotal.com/gui/file/d9d32432ec7b610830ab167d4671e5aa212eb8996e16ea871597abe04309d1e6/detection)
 
 **SHA-256**
 ```
-5cc2118ce29e87f0b5d5de0682b6c25e247eaee26dc241ecd890e6a350f31163
+d9d32432ec7b610830ab167d4671e5aa212eb8996e16ea871597abe04309d1e6
 ```
 
 ## Built with
